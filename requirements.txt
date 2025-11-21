@@ -1,0 +1,4 @@
+# GitHub Top Stars Repository Fetcher - Dependencies
+# Python 3.7+
+
+requests>=2.25.0
